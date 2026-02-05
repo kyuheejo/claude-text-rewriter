@@ -1,0 +1,6 @@
+{
+  "prompt": "Rewrite this message to be warmer and more considerate of feelings, suitable for MBTI F-type people. Keep the core meaning but make the tone gentler and more empathetic. Only output the rewritten message, nothing else.",
+  "model": "claude-sonnet-4-20250514",
+  "max_tokens": 1024,
+  "hotkey": "<cmd>+<shift>+r"
+}
